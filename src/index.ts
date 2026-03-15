@@ -1,27 +1,42 @@
-import { BasePlugin, PluginManifest, PluginTool } from "@phantasy/core";
+import { BasePlugin, type PluginTool } from "@phantasy/agent/plugins";
 
-export class UcachePlugin extends BasePlugin {
-  readonly name = "cache";
-  readonly version = "1.0.0";
+export class CachePlugin extends BasePlugin {
+  name = "cache";
+  version = "2.0.0";
+  description = "Shared caching capability plugin for Phantasy runtimes.";
 
-  getManifest(): PluginManifest {
-    return {
-      name: this.name,
-      version: this.version,
-      description: "cache plugin for Phantasy",
-      author: "Phantasy",
-      license: "BUSL-1.1",
-      repository: "https://github.com/phantasy-bot/plugin-cache",
-    };
-  }
+  protected displayName = "Cache";
+  protected category = "infrastructure";
+  protected tags = ["cache","performance","infrastructure","runtime"];
+  protected permissions = [];
+  protected workspace = "operations" as const;
+  protected extensionKind = "capability" as const;
+  protected adminSurface =   {
+    "tabId": "cache",
+    "label": "Cache",
+    "section": "operations",
+    "workspace": "operations",
+    "kind": "generic",
+    "keywords": [
+      "cache",
+      "performance",
+      "infrastructure",
+      "runtime"
+    ]
+  } as const;
+  protected configSchema =   {
+    "type": "object",
+    "properties": {
+      "enabled": {
+        "type": "boolean",
+        "default": true
+      }
+    }
+  };
 
   getTools(): PluginTool[] {
     return [];
   }
-
-  async initialize(): Promise<void> {
-    console.log("[UcachePlugin] Initialized");
-  }
 }
 
-export default UcachePlugin;
+export default CachePlugin;

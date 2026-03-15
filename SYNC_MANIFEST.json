@@ -1,0 +1,63 @@
+{
+  "slug": "plugin-cache",
+  "packageName": "@phantasy/plugin-cache",
+  "displayName": "Cache",
+  "description": "Shared caching capability plugin for Phantasy runtimes.",
+  "workspace": "operations",
+  "extensionKind": "capability",
+  "category": "infrastructure",
+  "tags": [
+    "cache",
+    "performance",
+    "infrastructure",
+    "runtime"
+  ],
+  "permissions": [],
+  "visibility": "public",
+  "repoUrl": "https://github.com/phantasy-bot/plugin-cache",
+  "sourceOfTruth": "standalone-repo",
+  "syncMode": "scaffold-package",
+  "phase": "scaffold-only",
+  "repoExists": true,
+  "npmPublished": false,
+  "phantasy": {
+    "displayName": "Cache",
+    "category": "infrastructure",
+    "tags": [
+      "cache",
+      "performance",
+      "infrastructure",
+      "runtime"
+    ],
+    "workspace": "operations",
+    "extensionKind": "capability",
+    "permissions": [],
+    "platforms": [
+      "node"
+    ],
+    "productionReady": false,
+    "adminSurface": {
+      "tabId": "cache",
+      "label": "Cache",
+      "section": "operations",
+      "workspace": "operations",
+      "kind": "generic",
+      "keywords": [
+        "cache",
+        "performance",
+        "infrastructure",
+        "runtime"
+      ]
+    },
+    "configSchema": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    }
+  },
+  "exportedAt": "2026-03-15T15:23:37.081Z"
+}

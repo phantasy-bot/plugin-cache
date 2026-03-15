@@ -1,0 +1,21 @@
+{
+  "name": "@phantasy/plugin-cache",
+  "version": "2.0.0",
+  "description": "Shared caching capability plugin for Phantasy runtimes.",
+  "displayName": "Cache",
+  "workspace": "operations",
+  "extensionKind": "capability",
+  "adminSurface": {
+    "tabId": "cache",
+    "label": "Cache",
+    "section": "operations",
+    "workspace": "operations",
+    "kind": "generic",
+    "keywords": [
+      "cache",
+      "performance",
+      "infrastructure",
+      "runtime"
+    ]
+  }
+}
